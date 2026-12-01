@@ -1,0 +1,5 @@
+case,scene,evaluation_seed,window_start,window_end,baseline_success,suppress_z_success,baseline_steps,suppress_z_steps,baseline_peak_lift_mm,suppress_z_peak_lift_mm,baseline_end_lift_mm,suppress_z_end_lift_mm,baseline_contact_steps,suppress_z_contact_steps,suppress_z_modified_steps
+case-02,new-019,53117,58,60,False,False,280,280,2.731324702754112,2.3779949222938814,-1.2061662085782743e-07,2.1775775627119742e-09,38,17,3
+case-03,new-027,45117,54,56,False,False,280,280,3.0556797148677677,2.1703249304505996,2.1775428682424547e-09,2.1775498071363586e-09,6,8,3
+case-05,new-002,45117,55,57,True,True,138,138,233.39147308191704,223.11452349729,74.5469689497058,70.84390211685887,86,86,3
+case-06,new-006,45117,54,56,True,True,137,136,237.23185251077206,226.95144945679385,93.69316131408075,92.35687494121427,85,84,3

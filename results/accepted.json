@@ -1,0 +1,308 @@
+{
+  "task0_b6": {
+    "SFT": {
+      "successes": 220,
+      "episodes": 500
+    },
+    "KL-S17": {
+      "successes": 332,
+      "episodes": 500
+    },
+    "KL-S29": {
+      "successes": 360,
+      "episodes": 500
+    },
+    "KL-S43": {
+      "successes": 331,
+      "episodes": 500
+    },
+    "NoKL-S17": {
+      "successes": 347,
+      "episodes": 500
+    },
+    "NoKL-S29": {
+      "successes": 383,
+      "episodes": 500
+    },
+    "NoKL-S43": {
+      "successes": 342,
+      "episodes": 500
+    }
+  },
+  "task1_eval": [
+    {
+      "model": "SFT",
+      "split": "monitor",
+      "episodes": 20,
+      "successes": 11,
+      "success_pct": 55,
+      "43117": 7,
+      "44117": 4
+    },
+    {
+      "model": "SFT",
+      "split": "test",
+      "episodes": 20,
+      "successes": 8,
+      "success_pct": 40,
+      "45117": 4,
+      "46117": 4
+    },
+    {
+      "model": "KL-S29",
+      "split": "monitor",
+      "episodes": 20,
+      "successes": 12,
+      "success_pct": 60,
+      "43117": 7,
+      "44117": 5
+    },
+    {
+      "model": "KL-S29",
+      "split": "test",
+      "episodes": 20,
+      "successes": 11,
+      "success_pct": 55,
+      "45117": 5,
+      "46117": 6
+    },
+    {
+      "model": "Task1-S17",
+      "split": "monitor",
+      "episodes": 20,
+      "successes": 12,
+      "success_pct": 60,
+      "43117": 7,
+      "44117": 5
+    },
+    {
+      "model": "Task1-S17",
+      "split": "test",
+      "episodes": 20,
+      "successes": 13,
+      "success_pct": 65,
+      "45117": 6,
+      "46117": 7
+    },
+    {
+      "model": "Task1-S29",
+      "split": "monitor",
+      "episodes": 20,
+      "successes": 15,
+      "success_pct": 75,
+      "43117": 8,
+      "44117": 7
+    },
+    {
+      "model": "Task1-S29",
+      "split": "test",
+      "episodes": 20,
+      "successes": 13,
+      "success_pct": 65,
+      "45117": 5,
+      "46117": 8
+    },
+    {
+      "model": "Task1-S43",
+      "split": "monitor",
+      "episodes": 20,
+      "successes": 16,
+      "success_pct": 80,
+      "43117": 9,
+      "44117": 7
+    },
+    {
+      "model": "Task1-S43",
+      "split": "test",
+      "episodes": 20,
+      "successes": 14,
+      "success_pct": 70,
+      "45117": 6,
+      "46117": 8
+    }
+  ],
+  "task1_test": {
+    "mean_pct": 66.66666666666667,
+    "sample_sd_pp": 2.8867513459481287,
+    "min_pct": 65,
+    "max_pct": 70,
+    "mean_gain_over_sft_pp": 26.66666666666667,
+    "mean_gain_over_task0_kl_s29_pp": 11.666666666666671
+  },
+  "task1_pairs": [
+    {
+      "split": "monitor",
+      "reference": "SFT",
+      "candidate": "Task1-S17",
+      "n00": 7,
+      "n01": 2,
+      "n10": 1,
+      "n11": 10,
+      "net_pp": 5
+    },
+    {
+      "split": "monitor",
+      "reference": "KL-S29",
+      "candidate": "Task1-S17",
+      "n00": 6,
+      "n01": 2,
+      "n10": 2,
+      "n11": 10,
+      "net_pp": 0
+    },
+    {
+      "split": "monitor",
+      "reference": "SFT",
+      "candidate": "Task1-S29",
+      "n00": 4,
+      "n01": 5,
+      "n10": 1,
+      "n11": 10,
+      "net_pp": 20
+    },
+    {
+      "split": "monitor",
+      "reference": "KL-S29",
+      "candidate": "Task1-S29",
+      "n00": 3,
+      "n01": 5,
+      "n10": 2,
+      "n11": 10,
+      "net_pp": 15
+    },
+    {
+      "split": "monitor",
+      "reference": "SFT",
+      "candidate": "Task1-S43",
+      "n00": 4,
+      "n01": 5,
+      "n10": 0,
+      "n11": 11,
+      "net_pp": 25
+    },
+    {
+      "split": "monitor",
+      "reference": "KL-S29",
+      "candidate": "Task1-S43",
+      "n00": 3,
+      "n01": 5,
+      "n10": 1,
+      "n11": 11,
+      "net_pp": 20
+    },
+    {
+      "split": "test",
+      "reference": "SFT",
+      "candidate": "Task1-S17",
+      "n00": 7,
+      "n01": 5,
+      "n10": 0,
+      "n11": 8,
+      "net_pp": 25
+    },
+    {
+      "split": "test",
+      "reference": "KL-S29",
+      "candidate": "Task1-S17",
+      "n00": 4,
+      "n01": 5,
+      "n10": 3,
+      "n11": 8,
+      "net_pp": 10
+    },
+    {
+      "split": "test",
+      "reference": "SFT",
+      "candidate": "Task1-S29",
+      "n00": 7,
+      "n01": 5,
+      "n10": 0,
+      "n11": 8,
+      "net_pp": 25
+    },
+    {
+      "split": "test",
+      "reference": "KL-S29",
+      "candidate": "Task1-S29",
+      "n00": 4,
+      "n01": 5,
+      "n10": 3,
+      "n11": 8,
+      "net_pp": 10
+    },
+    {
+      "split": "test",
+      "reference": "SFT",
+      "candidate": "Task1-S43",
+      "n00": 6,
+      "n01": 6,
+      "n10": 0,
+      "n11": 8,
+      "net_pp": 30
+    },
+    {
+      "split": "test",
+      "reference": "KL-S29",
+      "candidate": "Task1-S43",
+      "n00": 3,
+      "n01": 6,
+      "n10": 3,
+      "n11": 8,
+      "net_pp": 15
+    }
+  ],
+  "task3": {
+    "strict_baselines": 4,
+    "baseline_successes": 2,
+    "modified_successes": 2,
+    "modified_actions": 12,
+    "actual_steps": 1669
+  },
+  "task5": {
+    "pooled": {
+      "baseline": {
+        "groups_hour": 29.154715636512176,
+        "trainer_s_sum": 1206.3455124890006,
+        "whole_control_steps_s": 5.210779113382175
+      },
+      "candidate": {
+        "groups_hour": 29.37004265328044,
+        "trainer_s_sum": 1217.864068597999,
+        "whole_control_steps_s": 5.161495574162412
+      }
+    },
+    "profile_totals": {
+      "all": {
+        "control_steps": 3143,
+        "action_chunks": 71,
+        "collection_s": 493.0604616719993,
+        "env_step_s": 413.58449086901237,
+        "render_s": 359.21708926599786,
+        "other_env_s": 54.367401603014514,
+        "prefix_s": 4.943004060998646,
+        "sde_s": 18.588806433001082,
+        "other_collection_s": 55.94416030898719,
+        "update_s": 73.33422809299918,
+        "render_pct_of_env": 86.8545840563849,
+        "save_s": 5.525910196000041,
+        "other_trainer_s": 45.085469959001784
+      },
+      "postwarm": {
+        "control_steps": 2142,
+        "action_chunks": 49,
+        "collection_s": 340.3805165699996,
+        "env_step_s": 283.6871183539861,
+        "render_s": 246.22859628396873,
+        "other_env_s": 37.45852207001735,
+        "prefix_s": 2.5197439400035364,
+        "sde_s": 12.75938787099949,
+        "other_collection_s": 41.414266405010494,
+        "update_s": 49.98903294199954,
+        "render_pct_of_env": 86.7958325752118
+      }
+    },
+    "throughput_change_fraction": 0.007385666848988226,
+    "adopt_omp2": false,
+    "recorded_behavior_equivalent": true
+  }
+}

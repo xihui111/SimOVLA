@@ -1,0 +1,331 @@
+[
+  {
+    "file": "src/flowvla_rl/__init__.py",
+    "source_sha256": "66fa40040ccb6d6144e36ead444ccafd5ce8853d94b307500c5a13be81c868b4",
+    "export_sha256": "66fa40040ccb6d6144e36ead444ccafd5ce8853d94b307500c5a13be81c868b4",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/checkpointing.py",
+    "source_sha256": "61d48542ec366c11e442d315d24ecc902a7f07e1c9fd4ae435cb78491d3aaa75",
+    "export_sha256": "61d48542ec366c11e442d315d24ecc902a7f07e1c9fd4ae435cb78491d3aaa75",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/cloud_audit.py",
+    "source_sha256": "fbca0e9639d81ebd7797e22b0c21195ec511bf8916c32cf4cfc197778564558a",
+    "export_sha256": "fbca0e9639d81ebd7797e22b0c21195ec511bf8916c32cf4cfc197778564558a",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/experiment_protocol.py",
+    "source_sha256": "ae79a0a66859bce709fb0b9e637930f7465ad527106d54311d3fc412a1a8ab6a",
+    "export_sha256": "ae79a0a66859bce709fb0b9e637930f7465ad527106d54311d3fc412a1a8ab6a",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/grpo.py",
+    "source_sha256": "758dd6578e1d164e3b64b1785490ca4b799e6b10f689b32eee55a467afa3e6c5",
+    "export_sha256": "758dd6578e1d164e3b64b1785490ca4b799e6b10f689b32eee55a467afa3e6c5",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/interaction_accounting.py",
+    "source_sha256": "408782f0c506b1967c5f23e50c99ff585f402a64471e1b163b55b77f8eb32c7c",
+    "export_sha256": "408782f0c506b1967c5f23e50c99ff585f402a64471e1b163b55b77f8eb32c7c",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/libero_rollout.py",
+    "source_sha256": "31808a4aa90344d2f98f544d9dfd9665e77fd08b1847fafa8e5a80c1cb5b2a31",
+    "export_sha256": "31808a4aa90344d2f98f544d9dfd9665e77fd08b1847fafa8e5a80c1cb5b2a31",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/libero_rollout_parallel.py",
+    "source_sha256": "8c6bd5695e441aeba01897ecdf06b552cec4f7bb722ec8ff94cf237fdd65753e",
+    "export_sha256": "8c6bd5695e441aeba01897ecdf06b552cec4f7bb722ec8ff94cf237fdd65753e",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/local_policy.py",
+    "source_sha256": "59e3b98bab3be4c4f96dab0e84dea4ff3c2980b0571f7dac9b1fdfc9a4e0f66d",
+    "export_sha256": "59e3b98bab3be4c4f96dab0e84dea4ff3c2980b0571f7dac9b1fdfc9a4e0f66d",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/reference.py",
+    "source_sha256": "23bbbbc29a341f7681e5782e27ba3ef426989f24b7aff18be425ab479da7b354",
+    "export_sha256": "23bbbbc29a341f7681e5782e27ba3ef426989f24b7aff18be425ab479da7b354",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/run_logging.py",
+    "source_sha256": "711348e8c9262056a02ded0cf894d7ad6de34334b6a609c3c77557b77d49a986",
+    "export_sha256": "711348e8c9262056a02ded0cf894d7ad6de34334b6a609c3c77557b77d49a986",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/runtime_contract.py",
+    "source_sha256": "fd4592b336a4722e78528e4b789b7e66f0fcb6a0717976bdc0a69c2d51bb260d",
+    "export_sha256": "fd4592b336a4722e78528e4b789b7e66f0fcb6a0717976bdc0a69c2d51bb260d",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/sde.py",
+    "source_sha256": "cf4e7fb3b06b0ec48406f122a35b94b5f42fdd17072ed3471beef155e5afe831",
+    "export_sha256": "cf4e7fb3b06b0ec48406f122a35b94b5f42fdd17072ed3471beef155e5afe831",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/smolvla_sde.py",
+    "source_sha256": "2c5332168a07fa6ed3adfdc4795e34f0e9952589d5da9a15652aeb6c9651047b",
+    "export_sha256": "2c5332168a07fa6ed3adfdc4795e34f0e9952589d5da9a15652aeb6c9651047b",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "src/flowvla_rl/training.py",
+    "source_sha256": "7304bef7d7776383322f6df54fababf3fd2e2d273e23d7acff0e8eefdd1392f5",
+    "export_sha256": "7304bef7d7776383322f6df54fababf3fd2e2d273e23d7acff0e8eefdd1392f5",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/audit_state_contract.py",
+    "source_sha256": "84c1be8859761f7ebc00a658ed3427e71eb3347e8f57f8d87a64ec4304ca18f0",
+    "export_sha256": "4d0a7f140927da0ba97127c1c3a0a87135587230b77f787075a06d54504a25cc",
+    "portable_path_edits": true,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/budget_child.py",
+    "source_sha256": "330a3cb2e64409186075c65aee448c6c456d04466b008b816b2486124b6f97c5",
+    "export_sha256": "330a3cb2e64409186075c65aee448c6c456d04466b008b816b2486124b6f97c5",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/budget_watchdog.py",
+    "source_sha256": "1aaf25f1434f31d84602171913b01d262695b63a0787d1d15857d687045ee230",
+    "export_sha256": "1aaf25f1434f31d84602171913b01d262695b63a0787d1d15857d687045ee230",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/capture_libero_observation.py",
+    "source_sha256": "cf75af212fb61e86d1730d21ae919b8905acfd99ac01964254217905f833fbe5",
+    "export_sha256": "cf75af212fb61e86d1730d21ae919b8905acfd99ac01964254217905f833fbe5",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/cloud_job.py",
+    "source_sha256": "da9e63fab03b87205cfba245be8b0fe987a10e0d6a4e7d716cadc6a79be2fc60",
+    "export_sha256": "da9e63fab03b87205cfba245be8b0fe987a10e0d6a4e7d716cadc6a79be2fc60",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/demo_grpo_signal.py",
+    "source_sha256": "37e0c50e09fce02619f540dca0dd5c5c95b949974060d55ca15d9d2d43f3d2f4",
+    "export_sha256": "37e0c50e09fce02619f540dca0dd5c5c95b949974060d55ca15d9d2d43f3d2f4",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/eval_local_policy.py",
+    "source_sha256": "e58950b632741404070f3aba911055f4e68e60720902b117254a5120caf316d5",
+    "export_sha256": "e58950b632741404070f3aba911055f4e68e60720902b117254a5120caf316d5",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/export_cloud_return.py",
+    "source_sha256": "cf7e4bdfc518fb5d98d305fb164de688e05f798a701943a2f669bc3671d3f84d",
+    "export_sha256": "cf7e4bdfc518fb5d98d305fb164de688e05f798a701943a2f669bc3671d3f84d",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/infer_smolvla_once.py",
+    "source_sha256": "26f89ffb8124830639bf613301cc65c7e0e75e9b98e9bf94c78e856ea76b79ad",
+    "export_sha256": "01bc74817ba16e2409b44629b4f67e0202c3ebc379549c91d3616d557ff3d9bb",
+    "portable_path_edits": true,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/libero_control_audit.py",
+    "source_sha256": "6a11ffbf0b341ecf1d6199db1149c4a8124e1e4b57704eab15b8a7c062263045",
+    "export_sha256": "6a11ffbf0b341ecf1d6199db1149c4a8124e1e4b57704eab15b8a7c062263045",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/resource_budget.py",
+    "source_sha256": "680c27390b8e6172cf212f7d19f314785b4835c6851a3510f469aa9d8fbc0cf1",
+    "export_sha256": "680c27390b8e6172cf212f7d19f314785b4835c6851a3510f469aa9d8fbc0cf1",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/run_local_closed_loop.py",
+    "source_sha256": "f0c0ce4036574d7440d99b5d6e06b883bfb5e1ae8b8877f665e0e8caa618f446",
+    "export_sha256": "33f8ed2ab09d140ac565360f53c3ea8b1d571bca8081342908fbb34d750e3bd0",
+    "portable_path_edits": true,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/summarize_interactions.py",
+    "source_sha256": "705bff65988a126fe7ebb55e2b237a185a8834de1f6a4de0519c2bf56b9e0c79",
+    "export_sha256": "705bff65988a126fe7ebb55e2b237a185a8834de1f6a4de0519c2bf56b9e0c79",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/train_grpo_libero.py",
+    "source_sha256": "c743094002bed6ec61ae7de6d88f7e78956d41e00ed2d65682c883a1996db342",
+    "export_sha256": "8552e403cdd52bf6390cc6164e75f2c9ac9678c0e76c9272f4840d22c395fdb6",
+    "portable_path_edits": true,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "tests/test_core_grpo.py",
+    "source_sha256": "2f6280d0a446c0ca8fab742a7c437423a79bf2afab9f393528df52c4629f0f71",
+    "export_sha256": "2f6280d0a446c0ca8fab742a7c437423a79bf2afab9f393528df52c4629f0f71",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/test_core_sde.py",
+    "source_sha256": "7e3afa90473c5cf23de49e78e28e9c42206e99bc2087ea2c09fad43ed61eec7b",
+    "export_sha256": "7e3afa90473c5cf23de49e78e28e9c42206e99bc2087ea2c09fad43ed61eec7b",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/test_smolvla_sde.py",
+    "source_sha256": "46e9c3ee213cf57c50f450c20c67a3cf158a98913542edc0a85b6bca0af0a246",
+    "export_sha256": "46e9c3ee213cf57c50f450c20c67a3cf158a98913542edc0a85b6bca0af0a246",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/test_training.py",
+    "source_sha256": "4044979ce563bb55286e0bbdefb35455cd5eaa6deab5d89b382e180fe30eab3a",
+    "export_sha256": "4044979ce563bb55286e0bbdefb35455cd5eaa6deab5d89b382e180fe30eab3a",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/test_reference.py",
+    "source_sha256": "790ff3e0dcffc19ce2bb0c2ec3d14ea1f35d393750b7660843850f3d9a8085ca",
+    "export_sha256": "790ff3e0dcffc19ce2bb0c2ec3d14ea1f35d393750b7660843850f3d9a8085ca",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/test_checkpointing.py",
+    "source_sha256": "2466ae4a8cdf0d6043e77828dd765ada62e6e7efb75196d16049f162551abb96",
+    "export_sha256": "2466ae4a8cdf0d6043e77828dd765ada62e6e7efb75196d16049f162551abb96",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/test_interaction_accounting.py",
+    "source_sha256": "81a00ee3a27c276e3ea54955a3b70cb8c777b212f12376a44edad3552d5b7802",
+    "export_sha256": "81a00ee3a27c276e3ea54955a3b70cb8c777b212f12376a44edad3552d5b7802",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/test_libero_rollout.py",
+    "source_sha256": "0c1389751e57888f61da27b89bb8eecdbfa1eeb93294bb2fabdabe3622037456",
+    "export_sha256": "0c1389751e57888f61da27b89bb8eecdbfa1eeb93294bb2fabdabe3622037456",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/test_resource_budget.py",
+    "source_sha256": "87ac8c00ca03d052df80cf845dd84f291b32d0bc0f5dc8ccd3fd9a562a2b18a7",
+    "export_sha256": "87ac8c00ca03d052df80cf845dd84f291b32d0bc0f5dc8ccd3fd9a562a2b18a7",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/test_sampling_group_stop.py",
+    "source_sha256": "e5e8bdeae2cb204d40162d2bd328a0945385bd996d0bab17f34263fefbc74c2c",
+    "export_sha256": "e5e8bdeae2cb204d40162d2bd328a0945385bd996d0bab17f34263fefbc74c2c",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "tests/fixtures/budget_training_child.py",
+    "source_sha256": "092d78a0bd916d6ef0247dc0fb99f1595dc587f2efaa5da108b8b8ca22f3abe6",
+    "export_sha256": "092d78a0bd916d6ef0247dc0fb99f1595dc587f2efaa5da108b8b8ca22f3abe6",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "LICENSE",
+    "source_sha256": "5a76e5bab16c39b0f82803081710840c108f58899f7300b0efeac14f2496c58e",
+    "export_sha256": "5a76e5bab16c39b0f82803081710840c108f58899f7300b0efeac14f2496c58e",
+    "portable_path_edits": false,
+    "source_snapshot": "G2 verified source snapshot"
+  },
+  {
+    "file": "configs/task1-init-states.json",
+    "source_sha256": "243997573c0463706eb528d0a4b5d876bdb664177f42f9ea2837c0e8a69910c0",
+    "export_sha256": "243997573c0463706eb528d0a4b5d876bdb664177f42f9ea2837c0e8a69910c0",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "diagnostics/task1/task1_eval.py",
+    "source_sha256": "fee19dea8916463b7b9d844e1bc85bedbb980faf9c1b3b5b7b48285029248cef",
+    "export_sha256": "fee19dea8916463b7b9d844e1bc85bedbb980faf9c1b3b5b7b48285029248cef",
+    "portable_path_edits": false,
+    "source_snapshot": "D40 follow-up kit"
+  },
+  {
+    "file": "diagnostics/task1/task1-init-states.json",
+    "source_sha256": "243997573c0463706eb528d0a4b5d876bdb664177f42f9ea2837c0e8a69910c0",
+    "export_sha256": "243997573c0463706eb528d0a4b5d876bdb664177f42f9ea2837c0e8a69910c0",
+    "portable_path_edits": false,
+    "source_snapshot": "accepted Task1 stage"
+  },
+  {
+    "file": "scripts/profile_train.py",
+    "source_sha256": "d193f43c82293e20209933bbc6dd8939ec47761f17d885e2aa5b5c1f43ff8c36",
+    "export_sha256": "d193f43c82293e20209933bbc6dd8939ec47761f17d885e2aa5b5c1f43ff8c36",
+    "portable_path_edits": false,
+    "source_snapshot": "D40 follow-up kit"
+  },
+  {
+    "file": "diagnostics/grasp.py",
+    "source_sha256": "87b7e4174d608307952623eb398b6abb5cc555e42ed7055939180fcc9713cf6c",
+    "export_sha256": "87b7e4174d608307952623eb398b6abb5cc555e42ed7055939180fcc9713cf6c",
+    "portable_path_edits": false,
+    "source_snapshot": "D40 follow-up kit"
+  },
+  {
+    "file": "diagnostics/d29/diagnostic_replay.py",
+    "source_sha256": "e358ca71b4d52e28216eb7f7947a9629516efbf3c71874ca2d9189be2bfd328d",
+    "export_sha256": "e358ca71b4d52e28216eb7f7947a9629516efbf3c71874ca2d9189be2bfd328d",
+    "portable_path_edits": false,
+    "source_snapshot": "D40 follow-up kit"
+  }
+]
