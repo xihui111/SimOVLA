@@ -6,6 +6,7 @@ Use Python 3.12+ for the package. Run the result check first. It uses only the s
 
 ```bash
 python scripts/verify_results.py
+python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
 python -m pip install -e ".[test]"
 PYTHONPATH="$PWD/src:$PWD/scripts" python -m pytest -q
 python scripts/demo_grpo_signal.py
@@ -13,7 +14,7 @@ python scripts/train_grpo_libero.py --help
 python scripts/eval_local_policy.py --help
 ```
 
-Use a matching PyTorch build and a Linux or WSL shell for the listed tests. The budget integration checks also import the CLI wrappers in subprocesses. The CPU tests use small tensors and synthetic fixtures. The smoke exercises the project's real group advantage, ratio and gradient computation. It runs no LIBERO or SmolVLA model.
+The install command selects a CPU-only PyTorch wheel. Use a Linux or WSL shell for the listed tests. The budget integration checks also import the CLI wrappers in subprocesses. The CPU tests use small tensors and synthetic fixtures. The smoke exercises the project's group advantage, ratio and gradient computation. Model and simulator prerequisites follow below. [CPU workflow](../.github/workflows/cpu.yml)
 
 ## Real-model prerequisites and assets
 

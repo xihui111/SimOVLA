@@ -4,6 +4,33 @@ Online reinforcement-learning post-training for **SmolVLA** in **LIBERO Object**
 
 [简体中文](README_zh.md) · [Reproduce the tables](docs/reproducibility.md) · [Source tour](docs/architecture.md) · [Experimental protocol](docs/experiments.md)
 
+## Results
+
+**Task0 B6 evaluates seven policies over 3,500 matched rollout episodes.** On the separate Task1 fixed Test, three independent training seeds reached **65%, 65% and 70%**, up **26.67 percentage points on average** from the 40% SFT baseline.
+
+| Protocol and model | SFT | KL | NoKL |
+| --- | ---: | ---: | ---: |
+| Task0 B6 · S17 | 44.0% | 66.4% | 69.4% |
+| Task0 B6 · S29 | 44.0% | 72.0% | 76.6% |
+| Task0 B6 · S43 | 44.0% | 66.2% | 68.4% |
+
+B6 uses 50 fixed new initial states × 10 evaluation seeds per model. The same 220/500 SFT episodes are referenced in all three rows. KL/NoKL match within-seed logical group opportunities. Actual interaction counts vary. NoKL leads by +3.0, +4.6 and +2.2 percentage points in this evaluation. These are descriptive comparisons of three trained seed pairs under this fixed protocol.
+
+| Task1 model | Monitor | Test |
+| --- | ---: | ---: |
+| Original SFT | 11/20 | 8/20 |
+| Task0 KL-S29 | 12/20 | 11/20 |
+| Task1-S17 | 12/20 | 13/20 |
+| Task1-S29 | 15/20 | 13/20 |
+| Task1-S43 | 16/20 | 14/20 |
+
+Task1 Test uses 10 frozen initial states × two evaluation seeds per model. The three training seeds reach **66.67% mean, 2.89 pp sample SD**. The gains against SFT are +25/+25/+30 pp, or **+26.67 pp on average**. Against Task0 KL-S29, each policy also loses three previously successful pairs. [Per-scene results, training curves and full pairing](docs/experiments.md)
+
+## Failure analysis and profiling
+
+- **Suppress-Z.** Four strict historical baselines matched the original actions byte for byte. A three-step override changed only 12 positive vertical command components across four cases. Both arms succeeded on 2/4 and peak lift fell in all four cases. Contact timing localizes behavior in those cases; contact logs do not measure grasp force.
+- **OMP4 vs OMP2.** The ABBA comparison measured 29.155 vs 29.370 groups/h after one warmup group. The complete trainer totals were 1,206.35 vs 1,217.86 s. Behavior checks passed, throughput improved by 0.74% and trainer time grew. The acceptance rule required at least 20% higher throughput and no end-to-end slowdown, so the project kept OMP4. In the separate synchronized profile, OSMesa render accounted for 86.80% of post-warmup environment-step time. [Timing details and figures](docs/experiments.md)
+
 ## Demo
 
 ![Recorded end-effector and target-object trajectories from matched LIBERO rollouts](assets/demo/paired-trajectory.png)
@@ -37,35 +64,11 @@ flowchart LR
 
 The policy predicts chunks of 7-D continuous controls. Training uses SDE denoising and the sampled transition density as a surrogate. Evaluation uses seeded ODE denoising. Per-episode advantage is terminal reward minus its group mean. Homogeneous reward groups consume the sampling budget and skip optimization. [Tensor shapes and source map](docs/architecture.md) · [Objective and numerical checks](docs/methodology.md)
 
-## Results
-
-| Protocol and model | SFT | KL | NoKL |
-| --- | ---: | ---: | ---: |
-| Task0 B6 · S17 | 44.0% | 66.4% | 69.4% |
-| Task0 B6 · S29 | 44.0% | 72.0% | 76.6% |
-| Task0 B6 · S43 | 44.0% | 66.2% | 68.4% |
-
-B6 uses 50 fixed new initial states × 10 evaluation seeds per model. The same 220/500 SFT episodes are referenced in all three rows. KL/NoKL match within-seed logical group opportunities. Actual interaction counts vary. NoKL leads by +3.0, +4.6 and +2.2 percentage points in this evaluation. Three train seeds support a descriptive ablation.
-
-| Task1 model | Monitor | Test |
-| --- | ---: | ---: |
-| Original SFT | 11/20 | 8/20 |
-| Task0 KL-S29 | 12/20 | 11/20 |
-| Task1-S17 | 12/20 | 13/20 |
-| Task1-S29 | 15/20 | 13/20 |
-| Task1-S43 | 16/20 | 14/20 |
-
-Task1 Test uses 10 frozen initial states × two evaluation seeds per model. The three training seeds reach **66.67% mean, 2.89 pp sample SD**. The gains against SFT are +25/+25/+30 pp. Against Task0 KL-S29, each policy also loses three previously successful pairs. [Per-scene results, training curves and full pairing](docs/experiments.md)
-
-## Failure analysis and profiling
-
-- **Suppress-Z.** Four strict historical baselines matched the original actions byte for byte. A three-step override changed only 12 positive vertical command components across four cases. Both arms succeeded on 2/4 and peak lift fell in all four cases. Contact timing localizes behavior in those cases; contact logs do not measure grasp force.
-- **OMP4 vs OMP2.** The ABBA comparison measured 29.155 vs 29.370 groups/h after one warmup group. The complete trainer totals were 1,206.35 vs 1,217.86 s. Behavior checks passed, throughput improved by 0.74% and trainer time grew. The acceptance rule required at least 20% higher throughput and no end-to-end slowdown, so the project kept OMP4. In the separate synchronized profile, OSMesa render accounted for 86.80% of post-warmup environment-step time. [Timing details and figures](docs/experiments.md)
-
 ## Reproducibility
 
 ```bash
 python scripts/verify_results.py
+python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
 python -m pip install -e ".[test]"
 PYTHONPATH="$PWD/src:$PWD/scripts" python -m pytest -q
 python scripts/demo_grpo_signal.py
