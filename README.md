@@ -1,5 +1,7 @@
 # SimOVLA
 
+[![CPU checks](https://github.com/xihui111/SimOVLA/actions/workflows/cpu.yml/badge.svg?branch=main)](https://github.com/xihui111/SimOVLA/actions/workflows/cpu.yml)
+
 Online reinforcement-learning post-training for **SmolVLA** in **LIBERO Object**. This project adapts the community FlowVLA-RL implementation to audit continuous action sampling, compare policies on matched scenes, and recover a training run at a complete-group boundary. The vision-language backbone stays frozen. RL updates the model's action expert and associated projections.
 
 [简体中文](README_zh.md) · [Reproduce the tables](docs/reproducibility.md) · [Source tour](docs/architecture.md) · [Experimental protocol](docs/experiments.md)

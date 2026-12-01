@@ -1,5 +1,7 @@
 # SimOVLA
 
+[![CPU 测试](https://github.com/xihui111/SimOVLA/actions/workflows/cpu.yml/badge.svg?branch=main)](https://github.com/xihui111/SimOVLA/actions/workflows/cpu.yml)
+
 在 LIBERO Object 仿真中对 SmolVLA 做在线强化学习后训练。项目基于社区 FlowVLA-RL，冻结视觉语言主干，更新模型内部动作专家及关联投影。重点是实跑闭环、逐回合配对、多 seed 对照与可核验恢复。
 
 [English](README.md) · [复现](docs/reproducibility.md) · [架构与源码](docs/architecture.md) · [实验详情](docs/experiments.md)
