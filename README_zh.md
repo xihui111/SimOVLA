@@ -20,9 +20,10 @@ Task1 三训练 seed 的 Test 均值为 **66.67%**，样本标准差 **2.89 个�
 
 ## 技术路线与工程结论
 
-- 双路 RGB、本体状态和语言输入 SmolVLA。动作专家 SDE 生成连续动作块，LIBERO 闭环执行。每组同初态四回合，奖励中心化后重打分，GRPO 更新可训练参数。冻结 ODE 评价沿用真实模型和配对协议。[架构图](docs/architecture.md)
-- 检查点覆盖 AdamW、RNG 和逻辑进度。独立物理交互账本记录重采、失败和确认控制步。历史 Task1-S17 一次 CUDA 组恢复通过学习器端点核对。[范围](docs/limitations.md)
-- Suppress-Z 四案两臂均 2/4，固定三步抑制没有改善成功率，峰值抬升均下降。OMP2 去预热组吞吐 +0.74%，完整 trainer 变慢，按预设门槛保留 OMP4。[实验图表](docs/experiments.md)
+- **在线 VLA 后训练与掩码对齐：** 双路 RGB、8 维本体状态和语言输入冻结 VLM 主干并复用共享 KV Prefix Cache，10 步保边缘 SDE 生成连续动作块并在 LIBERO 闭环执行；采用去标准差组内奖励中心化（Dr.GRPO）、填充维与提前终止步双重掩码、可选 $k_3$ KL 正则及回合均衡单块梯度累积更新动作专家（约 9,985 万参数），冻结评价切换为确定性 ODE。[架构图](docs/architecture.md)
+- **采集—打分混合精度一致性：** 修复 `bfloat16` 采集与 `float32` 重打分路径不一致引发的静默训崩（同轨迹实测 $\Delta\log p = -1.07$、重要性比率跌至 `0.34`，恒触发裁剪致连续 75 次更新零增益）；统一 `bfloat16` 前向契约与 `float32` 权重/密度累加，并在每次更新前强校验逐转移 `ratio == 1.0`（$\Delta\log p = 0$）。[采样契约](src/flowvla_rl/smolvla_sde.py) · [学习器校验](src/flowvla_rl/training.py)
+- **吞吐剖析与异步向量化采样：** CUDA 同步剖析定位单环境 rollout 中 GPU 推理仅占 7.8%，CPU 重置与仿真占 91.9%（OSMesa 离屏渲染占环境步耗时 86.80%）；[`libero_rollout_parallel.py`](src/flowvla_rl/libero_rollout_parallel.py) 基于 `AsyncVectorEnv` 实现多环境并行同初态组采集器，穿透校验 `init_state_id` 与初始观测哈希一致并共享策略批量前向。
+- **确定性恢复与受控诊断：** 检查点覆盖模型、AdamW、全链路 RNG 和逻辑进度，独立物理交互账本记录重采与确认控制步，历史 Task1-S17 一次 CUDA 组边界恢复通过端点核对。Suppress-Z 四案受控干预均 2/4 未改善成功率；ABBA 线程对照（OMP2 吞吐 +0.74%）未达预设 +20% 门槛，保留 OMP4。[实验图表](docs/experiments.md) · [范围](docs/limitations.md)
 
 ## 同初态演示
 

@@ -41,10 +41,12 @@ These curves come from the real D38 simulation replays. On **new-000 / evaluatio
 
 ## Highlights
 
-- **Online VLA updates.** Same-state SDE rollouts supply rewards and stored transition log densities. The trainer re-scores the sampled transitions, applies a clipped GRPO objective, and audits actual changes to FP32 trainable parameters.
-- **Matched comparison.** Task0 B6 covers 3,500 rollout episodes. Task1 complements the original S17 run with S29 and S43, each starting from the same SFT with a fresh optimizer.
+- **Online VLA updates.** Same-state SDE rollouts share a frozen VLM KV prefix cache across 10 denoising steps, masking padded dimensions and unexecuted post-termination steps. The trainer re-scores stored transitions under a Dr.GRPO objective with optional $k_3$ reference KL and episode-balanced single-chunk gradient accumulation.
+- **Rollout–learner precision alignment.** Unifying the `bfloat16` forward autocast path with `float32` trainable weights and density math eliminates silent importance-ratio collapse (where `bf16` rollout vs `fp32` rescoring drifted by $\Delta\log p = -1.07$, or $\text{ratio} = 0.34$, stalling 75 updates); `check_initial_ratio` enforces exact `ratio == 1.0` ($\Delta\log p = 0$) before every optimizer step. [Sampler contract](src/flowvla_rl/smolvla_sde.py) · [Learner audit](src/flowvla_rl/training.py)
+- **Matched comparison and KL ablation.** Task0 B6 covers 3,500 paired rollout episodes (SFT 44.0% → best 76.6%, with NoKL leading matched-budget KL by +2.2 to +4.6 pp across all three seeds). Task1 complements S17 with S29 and S43 from the same SFT (+26.67 pp mean gain on fixed Test).
+- **Bottleneck profiling and parallel rollout.** Synchronized profiling localized 91.9% of single-env rollout time to CPU reset and simulation (OSMesa render alone takes 86.80% of step time, while GPU inference takes 7.8%). [`libero_rollout_parallel.py`](src/flowvla_rl/libero_rollout_parallel.py) adds an `AsyncVectorEnv` reset-matched group collector that asserts identical initial observation digests across workers and batches policy inference.
 - **Recovery and accounting.** Checkpoints track AdamW, RNG and logical progress. The interaction journal tracks actual requests and confirmed steps. One historical Task1-S17 CUDA recovery matched the original endpoint tensors, optimizer and RNG.
-- **Engineering decisions with controls.** A bounded grasp intervention yielded a negative result. An ABBA thread comparison preserved recorded behavior and failed the adoption gates.
+- **Engineering decisions with controls.** A bounded grasp intervention yielded a negative result. An ABBA thread comparison preserved recorded behavior and failed the +20% throughput adoption gate.
 
 ## Architecture and method
 
@@ -80,7 +82,7 @@ The first command uses only the standard library and checks exported rows agains
 
 | Directory | Contents |
 | --- | --- |
-| [src/flowvla_rl](src/flowvla_rl) | Model loading, SDE, GRPO, closed-loop rollout, checkpoint and trace accounting |
+| [src/flowvla_rl](src/flowvla_rl) | Model loading, SDE, GRPO, closed-loop and parallel rollout, checkpoint and trace accounting |
 | [scripts](scripts) · [configs](configs) | Training, ODE evaluation, budget wrapper, profiling and result checks |
 | [diagnostics](diagnostics) | Archived intervention and fixed Task1 evaluator source, with documented research inputs |
 | [tests](tests) | Selected existing CPU tests |
