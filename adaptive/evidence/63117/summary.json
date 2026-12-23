@@ -1,0 +1,272 @@
+{
+  "seed": 63117,
+  "arms": {
+    "A": {
+      "n": 50,
+      "successes": 33,
+      "success_rate": 0.66,
+      "touched": 50,
+      "touched_failures": 17,
+      "touched_failure_rate": 0.34,
+      "calls_per_episode": 4.04,
+      "calls_within_5_steps_of_contact": 84,
+      "width_alerts_while_touching": 0,
+      "rejected": 0,
+      "inference_p95_ms": 309.6060397980182,
+      "after_first_p95_ms": 309.5804977998341,
+      "boundary_xyz_jump_p95": 1.2571531176567075,
+      "mean_grip_flips": 5.54,
+      "mean_wall_s": 25.596745931279365,
+      "mean_sim_s": 9.404,
+      "calls_by_phase": {
+        "free": 73,
+        "grasp": 34,
+        "carry": 34,
+        "settle": 5,
+        "approach": 27,
+        "place": 29
+      },
+      "reasons": {
+        "prefix": 152,
+        "success": 33,
+        "horizon": 17
+      },
+      "calls": 202,
+      "steps": 9404,
+      "inference_s": 62.18665855704239,
+      "calls_per_100_steps": 2.148022118247554
+    },
+    "B": {
+      "n": 50,
+      "successes": 44,
+      "success_rate": 0.88,
+      "touched": 50,
+      "touched_failures": 6,
+      "touched_failure_rate": 0.12,
+      "calls_per_episode": 20.68,
+      "calls_within_5_steps_of_contact": 585,
+      "width_alerts_while_touching": 0,
+      "rejected": 0,
+      "inference_p95_ms": 309.37357759994484,
+      "after_first_p95_ms": 309.35525274926476,
+      "boundary_xyz_jump_p95": 0.8713358074426649,
+      "mean_grip_flips": 6.42,
+      "mean_wall_s": 27.3483633783595,
+      "mean_sim_s": 8.102,
+      "calls_by_phase": {
+        "free": 285,
+        "approach": 81,
+        "grasp": 132,
+        "carry": 325,
+        "place": 157,
+        "settle": 54
+      },
+      "reasons": {
+        "prefix": 984,
+        "success": 44,
+        "horizon": 6
+      },
+      "calls": 1034,
+      "steps": 8102,
+      "inference_s": 315.51895750292897,
+      "calls_per_100_steps": 12.76228091829178
+    },
+    "D": {
+      "n": 50,
+      "successes": 47,
+      "success_rate": 0.94,
+      "touched": 50,
+      "touched_failures": 3,
+      "touched_failure_rate": 0.06,
+      "calls_per_episode": 18.74,
+      "calls_within_5_steps_of_contact": 603,
+      "width_alerts_while_touching": 1,
+      "rejected": 0,
+      "inference_p95_ms": 310.0086784004816,
+      "after_first_p95_ms": 310.0584093997895,
+      "boundary_xyz_jump_p95": 0.701240426301956,
+      "mean_grip_flips": 6.98,
+      "mean_wall_s": 27.2024199322403,
+      "mean_sim_s": 8.225,
+      "calls_by_phase": {
+        "free": 256,
+        "approach": 61,
+        "grasp": 116,
+        "carry": 318,
+        "place": 137,
+        "settle": 49
+      },
+      "reasons": {
+        "prefix": 887,
+        "success": 47,
+        "horizon": 3
+      },
+      "calls": 937,
+      "steps": 8225,
+      "inference_s": 286.0296423320615,
+      "calls_per_100_steps": 11.39209726443769
+    },
+    "T": {
+      "n": 50,
+      "successes": 44,
+      "success_rate": 0.88,
+      "touched": 50,
+      "touched_failures": 6,
+      "touched_failure_rate": 0.12,
+      "calls_per_episode": 18.28,
+      "calls_within_5_steps_of_contact": 466,
+      "width_alerts_while_touching": 1,
+      "rejected": 0,
+      "inference_p95_ms": 309.75567854966357,
+      "after_first_p95_ms": 309.74852574981924,
+      "boundary_xyz_jump_p95": 0.9049860477447509,
+      "mean_grip_flips": 7.68,
+      "mean_wall_s": 27.25378656953988,
+      "mean_sim_s": 8.336,
+      "calls_by_phase": {
+        "free": 288,
+        "approach": 81,
+        "grasp": 133,
+        "carry": 188,
+        "place": 154,
+        "settle": 70
+      },
+      "reasons": {
+        "prefix": 864,
+        "success": 44,
+        "horizon": 6
+      },
+      "calls": 914,
+      "steps": 8336,
+      "inference_s": 279.0412267829306,
+      "calls_per_100_steps": 10.964491362763916
+    },
+    "G": {
+      "n": 50,
+      "successes": 44,
+      "success_rate": 0.88,
+      "touched": 50,
+      "touched_failures": 6,
+      "touched_failure_rate": 0.12,
+      "calls_per_episode": 18.62,
+      "calls_within_5_steps_of_contact": 482,
+      "width_alerts_while_touching": 0,
+      "rejected": 0,
+      "inference_p95_ms": 309.7110964990861,
+      "after_first_p95_ms": 309.68525299977046,
+      "boundary_xyz_jump_p95": 0.9050745964050293,
+      "mean_grip_flips": 7.52,
+      "mean_wall_s": 27.163063961839796,
+      "mean_sim_s": 8.275,
+      "calls_by_phase": {
+        "free": 289,
+        "approach": 83,
+        "grasp": 130,
+        "carry": 207,
+        "place": 154,
+        "settle": 68
+      },
+      "reasons": {
+        "prefix": 832,
+        "carry_descent": 45,
+        "success": 44,
+        "horizon": 6,
+        "carry_width": 4
+      },
+      "calls": 931,
+      "steps": 8275,
+      "inference_s": 284.0070504280266,
+      "calls_per_100_steps": 11.250755287009063
+    }
+  },
+  "primary": "G_vs_B",
+  "d_gap": 0.0064446831364124435,
+  "d_within_10pct": true,
+  "extended": 159,
+  "interrupts": 49,
+  "pairs": {
+    "G_vs_B": {
+      "rescued": [],
+      "regressed": [],
+      "net": 0,
+      "delta_pp": 0.0,
+      "exact_mcnemar_p": 1.0
+    },
+    "G_vs_A": {
+      "rescued": [
+        6,
+        7,
+        10,
+        14,
+        16,
+        23,
+        27,
+        30,
+        34,
+        42,
+        45,
+        47,
+        49
+      ],
+      "regressed": [
+        40,
+        48
+      ],
+      "net": 11,
+      "delta_pp": 22.0,
+      "exact_mcnemar_p": 0.00738525390625
+    },
+    "G_vs_T": {
+      "rescued": [],
+      "regressed": [],
+      "net": 0,
+      "delta_pp": 0.0,
+      "exact_mcnemar_p": 1.0
+    },
+    "G_vs_D": {
+      "rescued": [
+        45
+      ],
+      "regressed": [
+        5,
+        13,
+        40,
+        48
+      ],
+      "net": -3,
+      "delta_pp": -6.0,
+      "exact_mcnemar_p": 0.375
+    },
+    "T_vs_B": {
+      "rescued": [],
+      "regressed": [],
+      "net": 0,
+      "delta_pp": 0.0,
+      "exact_mcnemar_p": 1.0
+    },
+    "B_vs_A": {
+      "rescued": [
+        6,
+        7,
+        10,
+        14,
+        16,
+        23,
+        27,
+        30,
+        34,
+        42,
+        45,
+        47,
+        49
+      ],
+      "regressed": [
+        40,
+        48
+      ],
+      "net": 11,
+      "delta_pp": 22.0,
+      "exact_mcnemar_p": 0.00738525390625
+    }
+  }
+}

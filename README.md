@@ -8,6 +8,8 @@ Online reinforcement-learning post-training for **SmolVLA** in **LIBERO Object**
 
 ## Results
 
+**[Adaptive action execution · 700 episodes](adaptive/)** — With one frozen Task0 RL checkpoint, replanning after 8 or 16 steps with feedback reached **90%** versus **70%** for the original 50-step prefix in a two-seed replication. Fixed 8 reached 91% and fixed 9 reached 94%. The adaptive scheduler used **11% fewer model calls than fixed 8**. Feedback alone added no successes in the replication. [Code](adaptive/guard.py) · [Paired comparisons](adaptive/contrasts.csv) · [Report in Chinese](adaptive/report_zh.pdf)
+
 **Task0 B6 evaluates seven policies over 3,500 matched rollout episodes.** On the separate Task1 fixed Test, three independent training seeds reached **65%, 65% and 70%**, up **26.67 percentage points on average** from the 40% SFT baseline.
 
 | Protocol and model | SFT | KL | NoKL |

@@ -1,0 +1,128 @@
+{
+  "seeds": [
+    63117,
+    64117
+  ],
+  "unique_scenes": 50,
+  "episodes": 500,
+  "primary": "G_vs_B",
+  "d_within_10pct_both": true,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 42671,
+  "note": "Exploratory paired percentile intervals over scenes conditional on the two evaluation seeds. No Day3 pooling.",
+  "arms": {
+    "A": {
+      "successes": 70,
+      "n": 100,
+      "calls": 394,
+      "mean_wall_s": 24.87455017972952
+    },
+    "B": {
+      "successes": 91,
+      "n": 100,
+      "calls": 2124,
+      "mean_wall_s": 28.17509444287949
+    },
+    "D": {
+      "successes": 94,
+      "n": 100,
+      "calls": 1828,
+      "mean_wall_s": 26.516833923940066
+    },
+    "T": {
+      "successes": 90,
+      "n": 100,
+      "calls": 1856,
+      "mean_wall_s": 27.79518592153985
+    },
+    "G": {
+      "successes": 90,
+      "n": 100,
+      "calls": 1890,
+      "mean_wall_s": 27.66411896524005
+    }
+  },
+  "pairs": {
+    "G_vs_B": {
+      "delta_pp": -1.0,
+      "by_seed_pp": [
+        0.0,
+        -2.0
+      ],
+      "scene_bootstrap_95_pp": [
+        -3.0,
+        0.0
+      ],
+      "positive_scenes": 0,
+      "negative_scenes": 1,
+      "tied_scenes": 49
+    },
+    "G_vs_A": {
+      "delta_pp": 20.0,
+      "by_seed_pp": [
+        22.0,
+        18.0
+      ],
+      "scene_bootstrap_95_pp": [
+        12.0,
+        28.999999999999996
+      ],
+      "positive_scenes": 18,
+      "negative_scenes": 1,
+      "tied_scenes": 31
+    },
+    "G_vs_T": {
+      "delta_pp": 0.0,
+      "by_seed_pp": [
+        0.0,
+        0.0
+      ],
+      "scene_bootstrap_95_pp": null,
+      "positive_scenes": 0,
+      "negative_scenes": 0,
+      "tied_scenes": 50
+    },
+    "G_vs_D": {
+      "delta_pp": -4.0,
+      "by_seed_pp": [
+        -6.0,
+        -2.0
+      ],
+      "scene_bootstrap_95_pp": [
+        -11.0,
+        3.0
+      ],
+      "positive_scenes": 4,
+      "negative_scenes": 8,
+      "tied_scenes": 38
+    },
+    "T_vs_B": {
+      "delta_pp": -1.0,
+      "by_seed_pp": [
+        0.0,
+        -2.0
+      ],
+      "scene_bootstrap_95_pp": [
+        -3.0,
+        0.0
+      ],
+      "positive_scenes": 0,
+      "negative_scenes": 1,
+      "tied_scenes": 49
+    },
+    "B_vs_A": {
+      "delta_pp": 21.0,
+      "by_seed_pp": [
+        22.0,
+        20.0
+      ],
+      "scene_bootstrap_95_pp": [
+        13.0,
+        30.0
+      ],
+      "positive_scenes": 18,
+      "negative_scenes": 0,
+      "tied_scenes": 32
+    }
+  }
+}
